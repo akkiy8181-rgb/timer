@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>宿題チェック 12/3</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&display=swap');
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'M PLUS Rounded 1c',sans-serif; color:#1e293b; background:#fff; padding:10px; max-width:780px; margin:0 auto; font-size:10px; }
+  .header { display:flex; justify-content:space-between; align-items:flex-end; border-bottom:3px solid #3b82f6; padding-bottom:4px; margin-bottom:6px; }
+  .header h1 { font-size:18px; font-weight:800; }
+  .header .stat { font-size:11px; font-weight:700; text-align:right; }
+  .header .stat b { color:#dc2626; font-size:14px; }
+  .morning { display:flex; align-items:center; gap:4px; margin-bottom:6px; flex-wrap:wrap; }
+  .morning .lbl { font-weight:800; font-size:11px; margin-right:4px; }
+  .day { border:1.5px solid #cbd5e1; border-radius:6px; padding:2px 5px; text-align:center; font-size:9px; }
+  .day.ok { background:#dcfce7; border-color:#22c55e; }
+  .day.today { border-color:#f97316; border-width:2px; font-weight:800; }
+  .cols { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .klass { font-size:12px; font-weight:800; color:#fff; padding:3px 8px; border-radius:6px; margin:4px 0; }
+  .s2 { background:#3b82f6; } .s1 { background:#8b5cf6; }
+  .subj { font-weight:800; font-size:11px; margin:5px 0 2px; }
+  table { width:100%; border-collapse:collapse; margin-bottom:3px; }
+  th { background:#f1f5f9; font-size:8px; padding:1px 2px; border:1px solid #cbd5e1; }
+  td { border:1px solid #cbd5e1; padding:1px 3px; height:15px; }
+  td.c { width:28px; text-align:center; font-weight:800; color:#16a34a; }
+  tr.grp td { background:#fefce8; font-weight:700; font-size:9px; }
+  .due { color:#dc2626; font-weight:800; font-size:8px; margin-left:3px; }
+  .over { background:#dc2626; color:#fff; border-radius:3px; padding:0 3px; font-size:8px; }
+  .note { color:#64748b; font-size:8px; font-weight:400; }
+  @media print {
+    @page { size:A4; margin:8mm; }
+    * { -webkit-print-color-adjust:exact !important; print-color-adjust:exact !important; }
+    body { padding:0; max-width:100%; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>📋 そうまの宿題チェック</h1>
+  <div class="stat">12/3（木）時点　あと <b>14</b> 件<br>丸付け待ち 5件・直し待ち 2件</div>
+</div>
+
+<div class="morning">
+  <span class="lbl">🌅 朝の日々プリ</span>
+  <span class="day ok">11/26 ✓</span><span class="day ok">11/27 ✓</span>
+  <span class="day">11/28 □</span><span class="day">11/29 □</span><span class="day">11/30 □</span>
+  <span class="day ok">12/1 ✓</span><span class="day ok">12/2 ✓</span>
+  <span class="day today">12/3 今日 □</span>
+</div>
+
+<div class="cols">
+<div>
+  <div class="klass s2">S2クラス（必ずやる）</div>
+
+  <div class="subj">🔢 算数</div>
+  <table>
+    <tr><th style="text-align:left">やること</th><th>やった</th><th>丸付け</th><th>直し</th></tr>
+    <tr class="grp"><td colspan="4">STEP p76・p82／日々プリ <span class="over">12/2 期限切れ</span></td></tr>
+    <tr><td>Kステージ p76</td><td class="c">✓</td><td class="c">✓</td><td class="c">✓</td></tr>
+    <tr><td>Aステージプラス p82</td><td class="c">✓</td><td class="c">✓</td><td class="c"></td></tr>
+    <tr><td>日々プリ ①</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>日々プリ ②</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>日々プリ ③</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>日々プリ ④</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>日々プリ ⑤</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr class="grp"><td colspan="4">日々プリ 第29回<span class="due">12/9（水）まで</span></td></tr>
+    <tr><td>①　②　③　④　⑤</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+  </table>
+
+  <div class="subj">✏️ 国語</div>
+  <table>
+    <tr><th style="text-align:left">やること</th><th>やった</th><th>丸付け</th><th>直し</th></tr>
+    <tr class="grp"><td colspan="4">STEP p110〜114／漢字28回／日々プリ <span class="over">12/2 期限切れ</span></td></tr>
+    <tr><td>日々プリ28回 ①</td><td class="c">✓</td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>日々プリ28回 ②</td><td class="c">✓</td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>日々プリ28回 ③</td><td class="c">✓</td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>日々プリ28回 ④</td><td class="c">✓</td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>日々プリ28回 ⑤</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>STEP p110〜114</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>漢字の練習 第28回</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr class="grp"><td colspan="4">STEP p120・121／漢字28回 <span class="over">12/2 期限切れ</span></td></tr>
+    <tr><td>STEP p120・121</td><td class="c">✓</td><td class="c">✓</td><td class="c"></td></tr>
+    <tr><td>漢字 第28回</td><td class="c">✓</td><td class="c"></td><td class="c"></td></tr>
+    <tr class="grp"><td colspan="4">記述練習（毎日1つ・塾以外）<span class="due">12/6（日）確認</span></td></tr>
+    <tr><td>12/3　12/4　12/5　12/6</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr class="grp"><td colspan="4">日々プリ 第29回<span class="due">12/9（水）まで</span></td></tr>
+    <tr><td>①　②　③　④　⑤</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+  </table>
+
+  <div class="subj">🔬 理科</div>
+  <table>
+    <tr><th style="text-align:left">やること</th><th>やった</th><th>丸付け</th><th>直し</th></tr>
+    <tr class="grp"><td colspan="4">STEP p136〜141／日々プリ§28<span class="due">12/4（金）まで</span></td></tr>
+    <tr><td>要トレ p136,137 <span class="note">書込み</span></td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>計トレ p139 <span class="note">ノート</span></td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>確認A p140 <span class="note">ノート</span></td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>基本 p141 <span class="note">ノート</span></td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>日々プリ ①　②　③　④　⑤</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr class="grp"><td colspan="4">日々プリ 第29回<span class="due">12/9（水）まで</span></td></tr>
+    <tr><td>①　②　③　④　⑤</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+  </table>
+</div>
+
+<div>
+  <div class="klass s2">S2　その他</div>
+  <table>
+    <tr><th style="text-align:left">やること</th><th>やった</th><th>丸付け</th><th>直し</th></tr>
+    <tr><td>総合回テスト練習プリント<span class="due">12/12まで</span></td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>🏁 オープン模試 <span class="due">12/12（土）</span><br><span class="note">都合悪ければ事前連絡であと受け可</span></td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+  </table>
+
+  <div class="klass s1">💜 S1チャレンジ（追加分）</div>
+
+  <div class="subj">🔢 算数</div>
+  <table>
+    <tr><th style="text-align:left">やること</th><th>やった</th><th>丸付け</th><th>直し</th></tr>
+    <tr><td>STEP p83 Bステージプラス <span class="over">12/2</span></td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+  </table>
+
+  <div class="subj">✏️ 国語</div>
+  <table>
+    <tr><th style="text-align:left">やること</th><th>やった</th><th>丸付け</th><th>直し</th></tr>
+    <tr><td>STEP p110〜114 <span class="over">12/2</span></td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>漢字 第28回 <span class="over">12/2</span></td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>STEP p120,121<span class="due">12/4（金）まで</span></td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+  </table>
+
+  <div class="subj">🔬 理科</div>
+  <table>
+    <tr><th style="text-align:left">やること</th><th>やった</th><th>丸付け</th><th>直し</th></tr>
+    <tr class="grp"><td colspan="4">STEP p136〜143 <span class="over">12/2 期限切れ</span></td></tr>
+    <tr><td>要トレ</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>確認A</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>基本</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>応用</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>STEP p142 基本<span class="due">12/4（金）まで</span></td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+  </table>
+
+  <div style="margin-top:8px; border:1.5px solid #86efac; background:#f0fdf4; border-radius:8px; padding:6px 8px; font-size:9px; line-height:1.6; color:#15803d;">
+    <b>💡 ポイント</b><br>
+    ✅ <b>✓</b> はもう終わったもの。空欄をうめていこう！<br>
+    🔴 赤い「期限切れ」から先に片づけよう<br>
+    ⏰ 理科S2・S1追加は <b>12/4（金）</b>まで<br>
+    📝 第29回は第28回とセットで両方やる<br>
+    🏁 12/12（土）総合回テスト＆オープン模試
+  </div>
+</div>
+</div>
+
+</body>
+</html>
