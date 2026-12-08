@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>そうまのやることリスト 2026/12/08</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&display=swap');
+  :root { --yellow:#fbbf24; --orange:#f97316; --border:#e2e8f0; --subtext:#64748b; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'M PLUS Rounded 1c',sans-serif; background:#f8fafc; color:#1e293b; padding:12px; max-width:480px; margin:0 auto; }
+
+  .header { background:linear-gradient(135deg,#3b82f6,#8b5cf6); border-radius:14px; padding:10px 14px; margin-bottom:8px; color:white; display:flex; align-items:center; gap:10px; }
+  .header-text { flex:1; }
+  .header-date { font-size:10px; opacity:.85; }
+  .header-title { font-size:17px; font-weight:800; }
+  .header-memo { font-size:10px; background:rgba(255,255,255,.2); border-radius:6px; padding:3px 8px; margin-top:3px; display:inline-block; }
+  .header-icon { font-size:36px; opacity:.25; }
+
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:6px; margin-bottom:6px; }
+  .grid-full { grid-column:1/-1; }
+  .section-label { font-size:9px; font-weight:800; letter-spacing:.1em; color:var(--subtext); text-transform:uppercase; margin:6px 0 2px 2px; grid-column:1/-1; }
+
+  .task { background:white; border-radius:10px; padding:8px 10px; display:flex; align-items:center; gap:7px; border:1.5px solid var(--border); box-shadow:0 1px 2px rgba(0,0,0,.04); }
+  .task.highlight { border-color:var(--yellow); background:#fffbeb; }
+  .task.required  { border-color:var(--orange); }
+  .task.challenge { border-color:#a78bfa; background:#f5f3ff; }
+  .checkbox { width:22px; height:22px; border-radius:6px; border:2px solid var(--border); flex-shrink:0; background:white; }
+  .task-icon { font-size:15px; flex-shrink:0; width:18px; text-align:center; }
+  .task-body { flex:1; min-width:0; }
+  .task-name { font-size:11px; font-weight:700; line-height:1.3; }
+  .task-sub  { font-size:9px; color:var(--subtext); margin-top:1px; }
+  .reward { flex-shrink:0; }
+  .reward-star { font-size:9px; font-weight:800; color:#b45309; background:#fef3c7; border-radius:12px; padding:2px 5px; white-space:nowrap; border:1px solid var(--yellow); }
+  .reward-none { font-size:9px; color:#cbd5e1; }
+  .reward-challenge { font-size:9px; font-weight:800; color:#6d28d9; background:#ede9fe; border-radius:12px; padding:2px 5px; white-space:nowrap; border:1px solid #a78bfa; }
+
+  .milestone { background:linear-gradient(135deg,#fbbf24,#f97316); border-radius:10px; padding:8px 10px; display:flex; align-items:center; gap:7px; color:white; box-shadow:0 2px 6px rgba(251,191,36,.3); }
+  .milestone .checkbox { border-color:rgba(255,255,255,.6); background:rgba(255,255,255,.25); }
+  .milestone .task-name { color:white; font-size:12px; }
+  .milestone .reward-star { background:rgba(255,255,255,.25); border-color:rgba(255,255,255,.5); color:white; }
+
+  .bottom { display:grid; grid-template-columns:1fr 1fr; gap:6px; margin-top:6px; }
+  .summary { background:linear-gradient(135deg,#1e293b,#334155); color:white; border-radius:12px; padding:10px 12px; }
+  .summary-title { font-size:10px; font-weight:800; opacity:.8; margin-bottom:6px; }
+  .summary-row { display:flex; justify-content:space-between; font-size:10px; padding:2px 0; border-bottom:1px solid rgba(255,255,255,.08); }
+  .summary-row:last-of-type { border:none; }
+  .summary-total { display:flex; justify-content:space-between; align-items:center; margin-top:8px; padding-top:6px; border-top:1.5px solid rgba(255,255,255,.2); }
+  .summary-total-label { font-size:11px; font-weight:800; }
+  .summary-total-val { font-size:18px; font-weight:800; color:var(--yellow); }
+  .notes { background:#f0fdf4; border:1.5px solid #86efac; border-radius:12px; padding:10px 12px; }
+  .notes-title { font-size:10px; font-weight:800; color:#16a34a; margin-bottom:6px; }
+  .notes p { font-size:10px; color:#15803d; line-height:1.6; margin-bottom:4px; }
+  .notes p:last-child { margin-bottom:0; }
+
+  .due-badge { font-size:9px; font-weight:800; color:#dc2626; background:#fee2e2; border-radius:10px; padding:2px 6px; white-space:nowrap; border:1px solid #fca5a5; }
+
+  @media print {
+    @page { size:B5; margin:10mm; }
+    * { -webkit-print-color-adjust:exact !important; print-color-adjust:exact !important; }
+    body { background:white; padding:0; max-width:100%; }
+  }
+</style>
+</head>
+<body>
+<div class="header"><div class="header-text">
+<div class="header-date">📅 2026年12月8日（火）</div>
+<div class="header-title">⭐ そうまのやることリスト</div>
+<div class="header-memo">🔴 たまっている分をやっつける！ 第29回は 12/9(水)まで</div>
+</div><div class="header-icon">🎯</div></div>
+<div class="grid">
+<div class="section-label">🌅 朝のタスク</div>
+<div class="task highlight grid-full"><div class="checkbox"></div><div class="task-icon">🌅</div><div class="task-body"><div class="task-name">朝の日々プリ 1枚</div><div class="task-sub">毎朝1枚</div></div><div class="reward"><div class="reward-star">⭐5分券</div></div></div>
+<div class="section-label">🔴 たまっている分（12/2・12/4 期限切れ）</div>
+<div class="task required"><div class="checkbox"></div><div class="task-icon">🔬</div><div class="task-body"><div class="task-name">理科 要トレ p136,137</div><div class="task-sub">書き込み</div></div><div class="reward"><div class="reward-star">⭐10分券</div></div></div>
+<div class="task required"><div class="checkbox"></div><div class="task-icon">🔬</div><div class="task-body"><div class="task-name">理科 計トレ p139</div><div class="task-sub">ノート</div></div><div class="reward"><div class="reward-star">⭐10分券</div></div></div>
+<div class="task required"><div class="checkbox"></div><div class="task-icon">🔬</div><div class="task-body"><div class="task-name">理科 確認A p140</div><div class="task-sub">ノート</div></div><div class="reward"><div class="reward-star">⭐10分券</div></div></div>
+<div class="task required"><div class="checkbox"></div><div class="task-icon">🔬</div><div class="task-body"><div class="task-name">理科 基本 p141</div><div class="task-sub">ノート</div></div><div class="reward"><div class="reward-star">⭐10分券</div></div></div>
+<div class="task highlight grid-full"><div class="task-icon">🔬</div><div class="task-body"><div class="task-name">理科 日々プリ§28 ５枚</div><div class="task-sub">書き込み</div></div><div style="display:flex;gap:4px;flex-shrink:0;"><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">１</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">２</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">３</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">４</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">５</span></div></div></div>
+<div class="task highlight grid-full"><div class="task-icon">🔢</div><div class="task-body"><div class="task-name">算数 日々プリ（第28回分）５枚</div><div class="task-sub">書き込み</div></div><div style="display:flex;gap:4px;flex-shrink:0;"><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">１</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">２</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">３</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">４</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">５</span></div></div></div>
+<div class="task required"><div class="checkbox"></div><div class="task-icon">✏️</div><div class="task-body"><div class="task-name">国語 STEP p110〜114</div><div class="task-sub">ノート</div></div><div class="reward"><div class="reward-star">⭐10分券</div></div></div>
+<div class="task required"><div class="checkbox"></div><div class="task-icon">漢</div><div class="task-body"><div class="task-name">漢字の練習 第28回</div><div class="task-sub">しっかり練習！</div></div><div class="reward"><div class="reward-star">⭐10分券</div></div></div>
+<div class="task highlight"><div class="checkbox"></div><div class="task-icon">✏️</div><div class="task-body"><div class="task-name">国語 日々プリ28回 ⑤</div><div class="task-sub">のこり1枚！</div></div><div class="reward"><div class="reward-star">⭐5分券</div></div></div>
+<div class="task highlight"><div class="checkbox"></div><div class="task-icon">✍️</div><div class="task-body"><div class="task-name">記述練習 1つ</div><div class="task-sub">塾以外の記述を毎日1つ</div></div><div class="reward"><div class="reward-star">⭐5分券</div></div></div>
+<div class="milestone grid-full"><div class="checkbox"></div><div class="task-icon">🏆</div><div class="task-body"><div class="task-name">たまっている分ぜんぶ終わった！</div></div><div class="reward"><div class="reward-star">⭐ボーナス15分</div></div></div>
+<div class="section-label">📅 第29回 日々プリ（12/9 水まで）</div>
+<div class="task highlight grid-full"><div class="task-icon">🔢</div><div class="task-body"><div class="task-name">算数 日々プリ 第29回 ５枚</div><div class="task-sub">書き込み</div></div><div style="display:flex;gap:4px;flex-shrink:0;"><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">１</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">２</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">３</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">４</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">５</span></div></div></div>
+<div class="task highlight grid-full"><div class="task-icon">✏️</div><div class="task-body"><div class="task-name">国語 日々プリ 第29回 ５枚</div><div class="task-sub">書き込み</div></div><div style="display:flex;gap:4px;flex-shrink:0;"><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">１</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">２</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">３</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">４</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">５</span></div></div></div>
+<div class="task highlight grid-full"><div class="task-icon">🔬</div><div class="task-body"><div class="task-name">理科 日々プリ 第29回 ５枚</div><div class="task-sub">書き込み</div></div><div style="display:flex;gap:4px;flex-shrink:0;"><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">１</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">２</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">３</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">４</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:2px;"><div class="checkbox"></div><span style="font-size:8px;color:#64748b;font-weight:700;">５</span></div></div></div>
+<div class="section-label">✅ 丸付け・直し</div>
+<div class="task required"><div class="checkbox"></div><div class="task-icon">✅</div><div class="task-body"><div class="task-name">丸付けする</div><div class="task-sub">国語日々プリ28回①〜④・漢字28回</div></div><div class="reward"><div class="reward-star">⭐5分券</div></div></div>
+<div class="task required"><div class="checkbox"></div><div class="task-icon">🔁</div><div class="task-body"><div class="task-name">直しする</div><div class="task-sub">算数Aプラスp82・国語STEP p120,121</div></div><div class="reward"><div class="reward-star">⭐5分券</div></div></div>
+<div class="section-label">💜 S1チャレンジ</div>
+<div class="task challenge"><div class="checkbox"></div><div class="task-icon">🔢</div><div class="task-body"><div class="task-name">算数 STEP p83 Bプラス</div><div class="task-sub">ノート</div></div><div class="reward"><div class="reward-challenge">💜チャレンジ</div></div></div>
+<div class="task challenge"><div class="checkbox"></div><div class="task-icon">🔬</div><div class="task-body"><div class="task-name">理科 STEP p142 基本</div><div class="task-sub">ノート</div></div><div class="reward"><div class="reward-challenge">💜チャレンジ</div></div></div>
+</div>
+<div class="bottom">
+<div class="summary"><div class="summary-title">⭐ ごほうびまとめ</div>
+<div class="summary-row"><span>⭐10分券 × 6</span><span>60分</span></div>
+<div class="summary-row"><span>⭐5分券 × 5</span><span>25分</span></div>
+<div class="summary-row"><span>🏆 たまった分クリア</span><span>15分</span></div>
+<div class="summary-total"><div class="summary-total-label">🎮 最大合計</div><div class="summary-total-val">100分！</div></div></div>
+<div class="notes"><div class="notes-title">💡 ポイント</div>
+<p>🔴 まず理科（12/4期限）から！</p>
+<p>📅 第29回は12/9(水)まで</p>
+<p>🏁 12/12(土) 総合回テスト＆オープン模試</p>
+<p>💜 S1はできたらすごい！</p></div></div>
+</body></html>
